@@ -1,5 +1,6 @@
 import React from 'react';
 
+
 const WalletButton = ({ onConnect }: { onConnect: () => void }) => {
   const handleClick = () => {
     if (typeof window !== 'undefined') {
